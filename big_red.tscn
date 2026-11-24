@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bo1siwhua28tk"]
+
+[ext_resource type="Texture2D" uid="uid://n1d3aufxo5al" path="res://New Piskel-1.png (8).png" id="1_drr0s"]
+[ext_resource type="Texture2D" uid="uid://b4n3j6sqs4poa" path="res://New Piskel-2.png (4).png" id="2_xeive"]
+[ext_resource type="Texture2D" uid="uid://bukedqc7obmdv" path="res://New Piskel-3.png (1).png" id="3_bpwb1"]
+
+[node name="TextureButton" type="TextureButton" unique_id=1614283422]
+offset_right = 150.0
+offset_bottom = 150.0
+button_mask = 7
+texture_normal = ExtResource("1_drr0s")
+texture_pressed = ExtResource("2_xeive")
+texture_hover = ExtResource("3_bpwb1")
+stretch_mode = 0
