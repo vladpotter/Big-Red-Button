@@ -1,11 +1,24 @@
 [gd_scene format=3 uid="uid://caud6h4jvcjl0"]
 
 [ext_resource type="PackedScene" uid="uid://bo1siwhua28tk" path="res://big_red.tscn" id="1_0v62v"]
+[ext_resource type="Script" uid="uid://cacxv4bchhhat" path="res://score.gd" id="2_66asn"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_8q1g1"]
+line_spacing = 2.59
+font_size = 40
+shadow_size = 0
 
 [node name="Node2D" type="Node2D" unique_id=1898164852]
 
-[node name="TextureButton" parent="." unique_id=1614283422 instance=ExtResource("1_0v62v")]
+[node name="Button" parent="." unique_id=1614283422 instance=ExtResource("1_0v62v")]
 offset_left = 505.0
 offset_top = 254.0
 offset_right = 639.0
 offset_bottom = 388.0
+
+[node name="Score" type="Label" parent="." unique_id=1445193828]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "SCORE:"
+label_settings = SubResource("LabelSettings_8q1g1")
+script = ExtResource("2_66asn")
