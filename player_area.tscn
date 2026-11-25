@@ -11,5 +11,6 @@ offset_top = 254.0
 offset_right = 639.0
 offset_bottom = 388.0
 
-[node name="Node2D" parent="." unique_id=2056451295 instance=ExtResource("2_66asn")]
-position = Vector2(1, -1)
+[node name="Node2D" parent="." unique_id=2056451295 node_paths=PackedStringArray("score") instance=ExtResource("2_66asn")]
+position = Vector2(2, -1)
+score = NodePath("../Button")
