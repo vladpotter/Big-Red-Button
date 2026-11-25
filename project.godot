@@ -17,7 +17,7 @@ config/icon="res://icon.svg"
 
 [autoload]
 
-TextBox="*uid://cukbhq6sfnvi"
+Singletondialogue="*uid://dd2ghjfa2auep"
 
 [display]
 

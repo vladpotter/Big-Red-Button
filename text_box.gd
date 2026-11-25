@@ -9,7 +9,7 @@ var letterTime = 0.03
 var spaceTime = 0.06
 var puncTime = 0.2
 
-signal Finished_display()
+signal finished_displaying()
 
 func displayText(text_to_display: String):
 	text = text_to_display
@@ -34,7 +34,7 @@ func _display_letter():
 	label.text += text[letters]
 	letters += 1
 	if letters >= text.length():
-		Finished_display.emit()
+		finished_displaying.emit()
 		return
 		
 	match text[letters]:
