@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://bukedqc7obmdv" path="res://New Piskel-3.png (1).png" id="3_bpwb1"]
 [ext_resource type="Script" uid="uid://ua8wpb23wn5" path="res://big_red.gd" id="4_xeive"]
 
-[node name="TextureButton" type="TextureButton" unique_id=1614283422]
+[node name="big_red" type="TextureButton" unique_id=1614283422]
 offset_right = 150.0
 offset_bottom = 150.0
 button_mask = 7

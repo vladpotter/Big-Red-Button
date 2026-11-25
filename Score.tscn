@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ccu6qkhb8uxam"]
+
+[ext_resource type="Script" uid="uid://m78f6ekto5pe" path="res://labelscore.gd" id="1_7urb4"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_mq4wf"]
+line_spacing = 2.89
+font_size = 83
+
+[node name="Node2D" type="Node2D" unique_id=2056451295]
+script = ExtResource("1_7urb4")
+
+[node name="Label" type="Label" parent="." unique_id=1776338046]
+offset_right = 73.0
+offset_bottom = 54.0
+text = "SCORE:"
+label_settings = SubResource("LabelSettings_mq4wf")
