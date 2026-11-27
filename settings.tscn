@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bba0al2yglse0"]
+
+[ext_resource type="Script" uid="uid://dpftad2nrfdea" path="res://settings.gd" id="1_x2hje"]
+
+[node name="settings" type="Node2D" unique_id=1502445174]
+script = ExtResource("1_x2hje")
+
+[node name="Button" type="Button" parent="." unique_id=186729265]
+offset_left = 270.0
+offset_top = 180.0
+offset_right = 871.0
+offset_bottom = 410.0
+theme_override_font_sizes/font_size = 104
+text = "Main Menu"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

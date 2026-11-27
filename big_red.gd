@@ -1,6 +1,6 @@
 extends TextureButton
 @onready var score = 0
-
+var First_click = false
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
