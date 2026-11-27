@@ -4,4 +4,11 @@ The Button: I have lost my texture.
 The Button: You took it didn't you
 - No
 	The Button: Will you help me find it?
+	- Yes
+		The Button: Thank you, we must earn money to aid in our quest, click me to make money.
+	- No 
+		The Button: Oh, the game is over.
+		The Button: I guess you lose.
+		The Button: Ok, goodbye.
+		The Button: Where is the game over screen?
 => END
