@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://40qmhtt1bvhc"
+path="res://.godot/imported/Button_Lines.dialogue-10a445d455dc015d986e3eb76649fd5c.tres"
+
+[deps]
+
+source_file="res://Button_Lines.dialogue"
+dest_files=["res://.godot/imported/Button_Lines.dialogue-10a445d455dc015d986e3eb76649fd5c.tres"]
+
+[params]
+
+defaults=true
