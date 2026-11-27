@@ -1,4 +1,7 @@
 ~ start
-The Button: Hello.
-The Button: This is some talking, this is easy.
+The Button: What have you done!?
+The Button: I have lost my texture.
+The Button: You took it didn't you
+- No
+	The Button: Will you help me find it?
 => END
