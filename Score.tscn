@@ -12,5 +12,5 @@ script = ExtResource("1_7urb4")
 [node name="Label" type="Label" parent="." unique_id=1776338046]
 offset_right = 148.0
 offset_bottom = 59.0
-text = "SCORE:"
+text = "MONEY:"
 label_settings = SubResource("LabelSettings_mq4wf")

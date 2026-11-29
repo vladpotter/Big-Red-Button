@@ -1,6 +1,8 @@
 extends TextureButton
 @onready var score = 0
-var First_click = false
+var Dialogue_Start = false
+var Dialogue_Elwood_Meet
+var elwood = false
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -9,9 +11,14 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if Input.is_key_pressed(KEY_E):
-		DialogueManager.show_dialogue_balloon(load("res://Button_Lines.dialogue"))
-
+	if score >= 1 and not Dialogue_Start:
+		Dialogue_Start = true
+		DialogueManager.show_dialogue_balloon(load("res://Button_Lines.dialogue"), "start")
+	if score >= 20 and not Dialogue_Elwood_Meet:
+		Dialogue_Elwood_Meet = true
+		DialogueManager.show_dialogue_balloon(load("res://Button_Lines.dialogue"), "Uncle_Elwood")
+	if score >= 20:
+		elwood = true
 
 func _on_pressed() -> void:
 	score = score + 1

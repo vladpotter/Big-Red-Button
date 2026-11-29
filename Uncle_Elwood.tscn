@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://s7d5u27dhyu1"]
+
+[ext_resource type="Texture2D" uid="uid://dd8yevty1e2eq" path="res://Uncle_Elwood.png" id="1_eldt7"]
+[ext_resource type="Script" uid="uid://ca1sp0qg7rcen" path="res://uncle_elwood.gd" id="2_ntrpo"]
+
+[node name="elwood" type="TextureButton" unique_id=838271984 node_paths=PackedStringArray("elwood")]
+visible = false
+offset_right = 178.0
+offset_bottom = 178.0
+texture_normal = ExtResource("1_eldt7")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("2_ntrpo")
+elwood = NodePath(".")

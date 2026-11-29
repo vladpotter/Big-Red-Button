@@ -5,10 +5,21 @@ The Button: You took it didn't you
 - No
 	The Button: Will you help me find it?
 	- Yes
-		The Button: Thank you, we must earn money to aid in our quest, click me to make money.
-	- No 
-		The Button: Oh, the game is over.
-		The Button: I guess you lose.
-		The Button: Ok, goodbye.
-		The Button: Where is the game over screen?
+		The Button: Thank you, we must earn money to aid in our quest.
+		The Button: We will need at least $20
+=> END
+
+~ Uncle_Elwood
+The Button: Oh good we made $20, WHAT THE HECK IS MY UNCLE ELWOOD DOING HERE?!!?!
+The Button: I thought you were dead
+Uncle Elwood: No, I survived
+The Button: What happened to your nose?
+Uncle Elwood: What do you mean it's always looked like that...
+The Button: DO NOT PRESS ON UNLCE ELWOOD
+The Button: I have no idea what will happen
+The Button: We might die
+The Button: We might get teleported to another dimension
+The Button: Nobody has ever lived to tell the tale
+Uncle Elwood: You know I can hear you right?
+Uncle Elwood: Who are you even talking to, are you okay?
 => END

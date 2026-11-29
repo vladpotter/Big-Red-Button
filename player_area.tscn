@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://bo1siwhua28tk" path="res://big_red.tscn" id="1_0v62v"]
 [ext_resource type="PackedScene" uid="uid://ccu6qkhb8uxam" path="res://Score.tscn" id="2_66asn"]
+[ext_resource type="PackedScene" uid="uid://s7d5u27dhyu1" path="res://Uncle_Elwood.tscn" id="3_e2cmi"]
 
 [node name="Node2D" type="Node2D" unique_id=1898164852]
 
@@ -14,3 +15,9 @@ offset_bottom = 388.0
 [node name="Node2D" parent="." unique_id=2056451295 node_paths=PackedStringArray("score") instance=ExtResource("2_66asn")]
 position = Vector2(2, -1)
 score = NodePath("../Button")
+
+[node name="TextureButton" parent="." unique_id=838271984 instance=ExtResource("3_e2cmi")]
+offset_left = 766.0
+offset_top = 249.0
+offset_right = 905.0
+offset_bottom = 388.0
