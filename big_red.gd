@@ -11,6 +11,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
+	print(elwood)
 	if score >= 1 and not Dialogue_Start:
 		Dialogue_Start = true
 		DialogueManager.show_dialogue_balloon(load("res://Button_Lines.dialogue"), "start")

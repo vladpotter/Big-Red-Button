@@ -16,8 +16,9 @@ offset_bottom = 388.0
 position = Vector2(2, -1)
 score = NodePath("../Button")
 
-[node name="TextureButton" parent="." unique_id=838271984 instance=ExtResource("3_e2cmi")]
+[node name="TextureButton" parent="." unique_id=838271984 node_paths=PackedStringArray("big_red") instance=ExtResource("3_e2cmi")]
 offset_left = 766.0
 offset_top = 249.0
 offset_right = 905.0
 offset_bottom = 388.0
+big_red = NodePath("../Button")

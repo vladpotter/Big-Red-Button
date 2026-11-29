@@ -1,5 +1,5 @@
 extends TextureButton
-@export var elwood: TextureButton
+@export var big_red: TextureButton
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -8,5 +8,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if elwood == true:
+	if big_red.elwood == true:
 		show()
+	if big_red.elwood == false:
+		hide()
