@@ -5,7 +5,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8q1g1"]
 size = Vector2(62, 78)
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1922996513]
+[node name="platformerButton" type="CharacterBody2D" unique_id=1922996513]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1351551331]
 position = Vector2(1, 6)

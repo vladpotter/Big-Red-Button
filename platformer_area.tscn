@@ -1,8 +1,17 @@
 [gd_scene format=3 uid="uid://b8b5yqtt4as32"]
 
 [ext_resource type="PackedScene" uid="uid://drlc4v72tjn0p" path="res://tile_map_layer.tscn" id="1_kpavn"]
+[ext_resource type="PackedScene" uid="uid://cwjxeqpr7ncmn" path="res://character_body_2d.tscn" id="2_vka21"]
+[ext_resource type="Script" uid="uid://dsbqi0oi8s3iy" path="res://platformerPlayer.gd" id="3_gj56j"]
 
 [node name="Platformer area" type="Node2D" unique_id=595606657]
 
 [node name="TileMapLayer" parent="." unique_id=1300793141 instance=ExtResource("1_kpavn")]
 position = Vector2(37, 121)
+
+[node name="platformerButton" parent="." unique_id=1922996513 instance=ExtResource("2_vka21")]
+position = Vector2(91, 581)
+script = ExtResource("3_gj56j")
+
+[node name="Camera2D" type="Camera2D" parent="platformerButton" unique_id=1081904433]
+position = Vector2(2, 2)

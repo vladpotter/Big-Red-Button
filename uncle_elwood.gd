@@ -12,3 +12,7 @@ func _process(delta: float) -> void:
 		show()
 	if big_red.elwood == false:
 		hide()
+
+
+func _on_pressed() -> void:
+	get_tree().change_scene_to_file("res://platformer_area.tscn")
