@@ -1,9 +1,15 @@
 [gd_scene format=3 uid="uid://cu3kqrfp8dqkj"]
 
 [ext_resource type="Script" uid="uid://fhta1d6ej07" path="res://main_menu.gd" id="1_06t4h"]
+[ext_resource type="Texture2D" uid="uid://cbjgqvwh0mntm" path="res://"Art"/New Piskel-5.png (2).png" id="2_7vrkn"]
 
 [node name="Main menu" type="Node2D" unique_id=1444098160]
 script = ExtResource("1_06t4h")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=963041111]
+position = Vector2(574.49994, 311.5)
+scale = Vector2(1.8390625, 1.1921874)
+texture = ExtResource("2_7vrkn")
 
 [node name="Button manager" type="Control" parent="." unique_id=1498344674]
 layout_mode = 3

@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dd8yevty1e2eq" path="res://Uncle_Elwood.png" id="1_eldt7"]
 [ext_resource type="Script" uid="uid://ca1sp0qg7rcen" path="res://uncle_elwood.gd" id="2_ntrpo"]
-[ext_resource type="Texture2D" uid="uid://bvnh8n0hjhhc3" path="res://New Piskel-5.png (1).png" id="2_wk8or"]
+[ext_resource type="Texture2D" uid="uid://bvnh8n0hjhhc3" path="res://"Art"/New Piskel-5.png (1).png" id="2_wk8or"]
 [ext_resource type="Texture2D" uid="uid://ke0oebhw2par" path="res://New Piskel-4.png (2).png" id="3_w827r"]
 
 [node name="elwood" type="TextureButton" unique_id=838271984]

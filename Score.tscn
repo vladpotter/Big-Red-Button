@@ -5,6 +5,7 @@
 [sub_resource type="LabelSettings" id="LabelSettings_mq4wf"]
 line_spacing = 2.89
 font_size = 43
+font_color = Color(0, 0, 0, 1)
 
 [node name="Score" type="Node2D" unique_id=2056451295]
 script = ExtResource("1_7urb4")

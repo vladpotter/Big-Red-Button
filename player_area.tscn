@@ -1,10 +1,16 @@
 [gd_scene format=3 uid="uid://caud6h4jvcjl0"]
 
 [ext_resource type="PackedScene" uid="uid://bo1siwhua28tk" path="res://big_red.tscn" id="1_0v62v"]
+[ext_resource type="Texture2D" uid="uid://cbjgqvwh0mntm" path="res://"Art"/New Piskel-5.png (2).png" id="1_iguh4"]
 [ext_resource type="PackedScene" uid="uid://ccu6qkhb8uxam" path="res://Score.tscn" id="2_66asn"]
 [ext_resource type="PackedScene" uid="uid://s7d5u27dhyu1" path="res://Uncle_Elwood.tscn" id="3_e2cmi"]
 
 [node name="Node2D" type="Node2D" unique_id=1898164852]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2035568261]
+position = Vector2(582, 325)
+scale = Vector2(1.8375001, 1.01875)
+texture = ExtResource("1_iguh4")
 
 [node name="Button" parent="." unique_id=1614283422 instance=ExtResource("1_0v62v")]
 offset_left = 505.0

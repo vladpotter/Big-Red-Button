@@ -17,7 +17,6 @@ config/icon="res://icon.svg"
 
 [autoload]
 
-Singletondialogue="uid://dd2ghjfa2auep"
 DialogueManager="*uid://c3rodes2l3gxb"
 
 [dialogue_manager]
