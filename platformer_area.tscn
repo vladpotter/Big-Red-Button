@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://oxfcq3ks177c" path="res://New Piskel-4.png (3).png" id="1_gj56j"]
 [ext_resource type="PackedScene" uid="uid://drlc4v72tjn0p" path="res://tile_map_layer.tscn" id="1_kpavn"]
 [ext_resource type="Texture2D" uid="uid://cbjgqvwh0mntm" path="res://New Piskel-5.png (2).png" id="2_0gpbv"]
-[ext_resource type="PackedScene" uid="uid://cwjxeqpr7ncmn" path="res://character_body_2d.tscn" id="2_vka21"]
+[ext_resource type="PackedScene" uid="uid://dxlgu1xslb2x" path="res://platformerplayer.tscn" id="2_vka21"]
 [ext_resource type="Texture2D" uid="uid://chibgi2o5sbmk" path="res://New Piskel-9.png.png" id="3_cea62"]
 [ext_resource type="Script" uid="uid://dsbqi0oi8s3iy" path="res://platformerPlayer.gd" id="3_gj56j"]
 [ext_resource type="Texture2D" uid="uid://cqvf782qfx72r" path="res://New Piskel-7.png.png" id="4_7xgrh"]
