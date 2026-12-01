@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cu3kqrfp8dqkj"]
 
 [ext_resource type="Script" uid="uid://fhta1d6ej07" path="res://main_menu.gd" id="1_06t4h"]
-[ext_resource type="Texture2D" uid="uid://cbjgqvwh0mntm" path="res://"Art"/New Piskel-5.png (2).png" id="2_7vrkn"]
+[ext_resource type="Texture2D" path="res://New Piskel-5.png (2).png" id="2_7vrkn"]
 
 [node name="Main menu" type="Node2D" unique_id=1444098160]
 script = ExtResource("1_06t4h")
