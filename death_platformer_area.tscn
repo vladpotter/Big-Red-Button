@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b0anygeiblyf6"]
+
+[ext_resource type="Script" uid="uid://cmuhx27f4561m" path="res://death_platformer_area.gd" id="1_26bx3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gd78m"]
+size = Vector2(11205, 29)
+
+[node name="Area2D" type="Area2D" unique_id=474804797]
+script = ExtResource("1_26bx3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1980951354]
+position = Vector2(-4535.5, 2.5)
+shape = SubResource("RectangleShape2D_gd78m")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
