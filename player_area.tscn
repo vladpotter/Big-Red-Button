@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://cbjgqvwh0mntm" path="res://New Piskel-5.png (2).png" id="1_iguh4"]
 [ext_resource type="PackedScene" uid="uid://ccu6qkhb8uxam" path="res://Score.tscn" id="2_66asn"]
 [ext_resource type="PackedScene" uid="uid://s7d5u27dhyu1" path="res://Uncle_Elwood.tscn" id="3_e2cmi"]
+[ext_resource type="PackedScene" uid="uid://beywpjqeob7oa" path="res://elwood_tp.tscn" id="5_lgtc1"]
 
 [node name="Node2D" type="Node2D" unique_id=1898164852]
 
@@ -28,3 +29,9 @@ offset_top = 249.0
 offset_right = 905.0
 offset_bottom = 388.0
 big_red = NodePath("../Button")
+
+[node name="ElwoodTP" parent="." unique_id=244352839 node_paths=PackedStringArray("big_red", "uncle_elwood") instance=ExtResource("5_lgtc1")]
+visible = false
+position = Vector2(594, 730)
+big_red = NodePath("../Button")
+uncle_elwood = NodePath("../TextureButton")
