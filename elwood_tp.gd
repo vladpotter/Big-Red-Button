@@ -12,6 +12,6 @@ func _process(delta: float) -> void:
 
 
 func _on_body_entered(body: CharacterBody2D) -> void:
-	big_red.score = uncle_elwood.Score_save
+	#big_red.score = uncle_elwood.Score_save
 	get_tree().change_scene_to_file("res://player_area.tscn")
 	
