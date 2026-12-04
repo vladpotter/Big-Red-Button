@@ -24,18 +24,20 @@ text = "You Lost"
 label_settings = SubResource("LabelSettings_8q1g1")
 
 [node name="PlayAgain" type="Button" parent="." unique_id=850889197]
-offset_left = 526.0
-offset_top = 260.0
-offset_right = 622.0
-offset_bottom = 291.0
+offset_left = 478.0
+offset_top = 339.0
+offset_right = 752.0
+offset_bottom = 415.0
+theme_override_font_sizes/font_size = 49
 text = "Main Menu"
 script = ExtResource("3_wmr2h")
 
 [node name="QUITLOSE" type="Button" parent="." unique_id=1565494526]
-offset_left = 551.0
-offset_top = 341.0
-offset_right = 593.0
-offset_bottom = 372.0
+offset_left = 534.0
+offset_top = 459.0
+offset_right = 681.6774
+offset_bottom = 568.0
+theme_override_font_sizes/font_size = 49
 text = "Quit"
 script = ExtResource("4_56rgi")
 

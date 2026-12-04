@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://s3ahq2p02ytg"]
+
+[ext_resource type="Texture2D" uid="uid://cgq3ecv4sehjk" path="res://New Piskel-11.png.png" id="1_o4lau"]
+[ext_resource type="Texture2D" uid="uid://bm7nn7iut6y4u" path="res://New Piskel-11.png (1).png" id="2_eva0n"]
+
+[node name="TextureButton" type="TextureButton" unique_id=1804376517]
+offset_left = -218.99997
+offset_top = -219.99997
+offset_right = 421.00003
+offset_bottom = 420.00003
+scale = Vector2(0.68, 0.68)
+texture_normal = ExtResource("1_o4lau")
+texture_hover = ExtResource("2_eva0n")

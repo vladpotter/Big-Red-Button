@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://djbfh5ey6g5cv"]
+
+[ext_resource type="Texture2D" uid="uid://cbjgqvwh0mntm" path="res://New Piskel-5.png (2).png" id="1_h3yos"]
+[ext_resource type="FontFile" uid="uid://clob5eg3w23ai" path="res://squares.ttf" id="2_ehxyi"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_8q1g1"]
+font = ExtResource("2_ehxyi")
+font_size = 54
+font_color = Color(0, 0, 0, 1)
+
+[node name="Node2D" type="Node2D" unique_id=616547845]
+
+[node name="bg" type="Sprite2D" parent="." unique_id=1370731591]
+position = Vector2(575, 323)
+scale = Vector2(2.00625, 1.0625)
+texture = ExtResource("1_h3yos")
+
+[node name="Label" type="Label" parent="." unique_id=1122976425]
+offset_left = 96.0
+offset_top = 249.0
+offset_right = 1242.0
+offset_bottom = 440.0
+text = "You Win! 
+You have found the button's texture!"
+label_settings = SubResource("LabelSettings_8q1g1")

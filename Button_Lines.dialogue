@@ -23,3 +23,18 @@ The Button: Nobody has ever lived to tell the tale
 Uncle Elwood: You know I can hear you right?
 Uncle Elwood: Who are you even talking to, are you okay?
 => END
+
+~ Shop
+The Shopkeeper: Hello
+The Shopkeeper: I am the shopkeeper
+The Shopkeeper: Do you want to buy something?
+- Food
+	The Shopkeeper: There is no more food
+- Tools
+	The Shopkeeper: No more tools
+- Button Texture
+	The Shopkeeper: Here is a button texture!
+	$> BigRed.texture = 1
+- Nothing
+	The Shopkeeper: Bye
+	$> BigRed.texture = 2

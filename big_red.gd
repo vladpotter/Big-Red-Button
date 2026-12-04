@@ -3,6 +3,8 @@ extends TextureButton
 var Dialogue_Start = false
 var Dialogue_Elwood_Meet
 var elwood = false
+var texture = 0
+var lose = false
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -20,6 +22,12 @@ func _process(delta: float) -> void:
 		DialogueManager.show_dialogue_balloon(load("res://Button_Lines.dialogue"), "Uncle_Elwood")
 	if score >= 20:
 		elwood = true
+	
+	if texture == 1:
+		get_tree().change_scene_to_file("res://winscreen.tscn")
+	
+	if texture == 2:
+		get_tree().change_scene_to_file("res://death.tscn")
 
 func _on_pressed() -> void:
 	score = score + 1

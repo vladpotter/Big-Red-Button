@@ -9,8 +9,8 @@
 [node name="Node2D" type="Node2D" unique_id=1898164852]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2035568261]
-position = Vector2(582, 325)
-scale = Vector2(1.8375001, 1.01875)
+position = Vector2(675, 314.99988)
+scale = Vector2(8.590626, 4.025)
 texture = ExtResource("1_iguh4")
 
 [node name="Button" parent="." unique_id=1614283422 instance=ExtResource("1_0v62v")]

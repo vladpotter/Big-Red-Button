@@ -1,7 +1,13 @@
 [gd_scene format=3 uid="uid://cu3kqrfp8dqkj"]
 
 [ext_resource type="Script" uid="uid://fhta1d6ej07" path="res://main_menu.gd" id="1_06t4h"]
-[ext_resource type="Texture2D" path="res://New Piskel-5.png (2).png" id="2_7vrkn"]
+[ext_resource type="Texture2D" uid="uid://cbjgqvwh0mntm" path="res://New Piskel-5.png (2).png" id="2_7vrkn"]
+[ext_resource type="FontFile" uid="uid://clob5eg3w23ai" path="res://squares.ttf" id="3_fu7sn"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_8q1g1"]
+font = ExtResource("3_fu7sn")
+font_size = 52
+font_color = Color(0, 0, 0, 1)
 
 [node name="Main menu" type="Node2D" unique_id=1444098160]
 script = ExtResource("1_06t4h")
@@ -20,9 +26,9 @@ offset_bottom = 40.0
 [node name="Play" type="Button" parent="Button manager" unique_id=1694976248]
 layout_mode = 0
 offset_left = 470.0
-offset_top = 147.0
+offset_top = 269.0
 offset_right = 631.0
-offset_bottom = 227.0
+offset_bottom = 349.0
 theme_override_font_sizes/font_size = 52
 text = "Play"
 
@@ -35,15 +41,13 @@ offset_bottom = 508.0
 theme_override_font_sizes/font_size = 52
 text = "Quit"
 
-[node name="setting" type="Button" parent="Button manager" unique_id=880803387]
-layout_mode = 0
-offset_left = 449.0
-offset_top = 286.0
-offset_right = 658.0
-offset_bottom = 366.0
-theme_override_font_sizes/font_size = 52
-text = "Settings"
+[node name="Label" type="Label" parent="." unique_id=199212501]
+offset_left = 306.0
+offset_top = 66.0
+offset_right = 840.0
+offset_bottom = 157.0
+text = "ERROR Missing Texture"
+label_settings = SubResource("LabelSettings_8q1g1")
 
 [connection signal="pressed" from="Button manager/Play" to="." method="_on_play_pressed"]
 [connection signal="pressed" from="Button manager/quit" to="." method="_on_quit_pressed"]
-[connection signal="pressed" from="Button manager/setting" to="." method="_on_setting_pressed"]
