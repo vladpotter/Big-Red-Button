@@ -3,7 +3,6 @@
 [ext_resource type="Texture2D" uid="uid://dct2a5t6uncht" path="res://New Piskel-6.png (1).png" id="1_4868a"]
 [ext_resource type="FontFile" uid="uid://clob5eg3w23ai" path="res://squares.ttf" id="2_f0m10"]
 [ext_resource type="Script" uid="uid://cwal4pioqo7hd" path="res://play_again.gd" id="3_wmr2h"]
-[ext_resource type="Script" uid="uid://b8602hk0h5v0f" path="res://quitlose.gd" id="4_56rgi"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_8q1g1"]
 font = ExtResource("2_f0m10")
@@ -32,14 +31,4 @@ theme_override_font_sizes/font_size = 49
 text = "Main Menu"
 script = ExtResource("3_wmr2h")
 
-[node name="QUITLOSE" type="Button" parent="." unique_id=1565494526]
-offset_left = 534.0
-offset_top = 459.0
-offset_right = 681.6774
-offset_bottom = 568.0
-theme_override_font_sizes/font_size = 49
-text = "Quit"
-script = ExtResource("4_56rgi")
-
 [connection signal="pressed" from="PlayAgain" to="PlayAgain" method="_on_pressed"]
-[connection signal="pressed" from="QUITLOSE" to="QUITLOSE" method="_on_pressed"]

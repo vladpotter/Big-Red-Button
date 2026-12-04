@@ -26,28 +26,18 @@ offset_bottom = 40.0
 [node name="Play" type="Button" parent="Button manager" unique_id=1694976248]
 layout_mode = 0
 offset_left = 470.0
-offset_top = 269.0
+offset_top = 346.0
 offset_right = 631.0
-offset_bottom = 349.0
+offset_bottom = 426.0
 theme_override_font_sizes/font_size = 52
 text = "Play"
 
-[node name="quit" type="Button" parent="Button manager" unique_id=1501561828]
-layout_mode = 0
-offset_left = 476.0
-offset_top = 428.0
-offset_right = 637.0
-offset_bottom = 508.0
-theme_override_font_sizes/font_size = 52
-text = "Quit"
-
 [node name="Label" type="Label" parent="." unique_id=199212501]
 offset_left = 306.0
-offset_top = 66.0
+offset_top = 126.0
 offset_right = 840.0
-offset_bottom = 157.0
+offset_bottom = 217.0
 text = "ERROR Missing Texture"
 label_settings = SubResource("LabelSettings_8q1g1")
 
 [connection signal="pressed" from="Button manager/Play" to="." method="_on_play_pressed"]
-[connection signal="pressed" from="Button manager/quit" to="." method="_on_quit_pressed"]

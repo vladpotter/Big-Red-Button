@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://cbjgqvwh0mntm" path="res://New Piskel-5.png (2).png" id="1_h3yos"]
 [ext_resource type="FontFile" uid="uid://clob5eg3w23ai" path="res://squares.ttf" id="2_ehxyi"]
+[ext_resource type="Script" uid="uid://c7ot2ya6bka2m" path="res://main_menu_win.gd" id="3_ehxyi"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_8q1g1"]
 font = ExtResource("2_ehxyi")
@@ -11,8 +12,8 @@ font_color = Color(0, 0, 0, 1)
 [node name="Node2D" type="Node2D" unique_id=616547845]
 
 [node name="bg" type="Sprite2D" parent="." unique_id=1370731591]
-position = Vector2(575, 323)
-scale = Vector2(2.00625, 1.0625)
+position = Vector2(575, 327.50003)
+scale = Vector2(2.00625, 1.4015627)
 texture = ExtResource("1_h3yos")
 
 [node name="Label" type="Label" parent="." unique_id=1122976425]
@@ -23,3 +24,15 @@ offset_bottom = 440.0
 text = "You Win! 
 You have found the button's texture!"
 label_settings = SubResource("LabelSettings_8q1g1")
+
+[node name="MainMenuWin" type="Button" parent="." unique_id=2019545514]
+offset_left = 458.0
+offset_top = 457.0
+offset_right = 691.0
+offset_bottom = 551.0
+theme_override_fonts/font = ExtResource("2_ehxyi")
+theme_override_font_sizes/font_size = 49
+text = "Main Menu"
+script = ExtResource("3_ehxyi")
+
+[connection signal="pressed" from="MainMenuWin" to="MainMenuWin" method="_on_pressed"]
